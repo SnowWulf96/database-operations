@@ -1,0 +1,10 @@
+{
+  "slug": "database-operations",
+  "lessons": 32,
+  "modules": 8,
+  "nodeTests": 8,
+  "executionChecks": 131,
+  "sourceHash": "084ebc95848b38d344f8cb443d58181b98641ed5942969944a8a07b668a3160d",
+  "status": "passed",
+  "runtime": "Pyodide 0.27.7"
+}
