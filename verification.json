@@ -2,9 +2,24 @@
   "slug": "database-operations",
   "lessons": 32,
   "modules": 8,
-  "nodeTests": 8,
+  "nodeTests": 11,
   "executionChecks": 131,
   "sourceHash": "084ebc95848b38d344f8cb443d58181b98641ed5942969944a8a07b668a3160d",
+  "fileHashes": {
+    "app.js": "dbd1f990d77a5e0a5a4d6a1e335574a8d5fae73c7fec67294179369a198060a9",
+    "concepts.js": "1c2ee164db67f6482cdba28dc36eb553ed563696e537e4db7b3802cf20627be2",
+    "course.js": "7c0d79d7b8490baea5c0e94cc9bdc7d123008e4999e93efd80f480591282d21d",
+    "curriculum.js": "084ebc95848b38d344f8cb443d58181b98641ed5942969944a8a07b668a3160d",
+    "index.html": "b92c7d9baac8e90c88f5cf7981a8da1f6c011568effac0638f79b373c261d03c",
+    "learning-notes.js": "00eca98d01c1537a8068a5066de51435368c535c5f468567900ca26604cf4615",
+    "local-result.js": "3684fdafa569233bf95cfff5c848aedcafe9af5d81eba3ca2bad0f7a2668049a",
+    "progress.js": "b6b1714c8ee83c0d2babf7aecef6be4e13fdebe7a08a95b8791c438fbbe1fd7e",
+    "python-worker.js": "de9c268fc521b3c2245a0efa37fd9c192ea17f66d03912fc8a331d8cf4a8a1da",
+    "runner.js": "2b610c2105791262066fe0cfcb54d2020a8708065a77cf419fd78c7a1cf6b276",
+    "sql-runtime-cases.js": "d2233d757614b04f779dd4f131217ad7a06f9d4434c57e45170abf39696944d8",
+    "sql-runtime.js": "202ec4b09f3ebb998db7669dd2598eb3c9deb78dddb218d653beceb1d758b621",
+    "styles.css": "b86f444c1c2863d0ccff660abd6c2eb785aaa91dc9f50eda46d6a61f4b82ed76"
+  },
   "status": "passed",
   "runtime": "Pyodide 0.27.7"
 }
